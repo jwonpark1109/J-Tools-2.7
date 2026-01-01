@@ -69,8 +69,8 @@ def save_slot(num, tid):
             new_s["start"] = nbt.TAG_Compound(); new_s["start"]["tool_name"] = nbt.TAG_String(tid)
             slots.append(new_s)
         n_file.write_file(SLOT_FILE_PATH)
-        print(f"✅ 슬롯 저장 완료: {slot_key} -> {tid}")
-    except Exception as e: print(f"❌ 슬롯 저장 실패: {e}")
+        print(f"[INFO]: slot save complete: {slot_key} -> {tid}")
+    except Exception as e: print(f"[ERROR]: slot save filled: {e}")
 
 # --- [4] 트리 실행 (오류 수정됨) ---
 def run_tree_worker(mode=None):
@@ -149,3 +149,4 @@ if __name__ == "__main__":
 
         elif cmd in ["exit", "quit"]: break
         else: print(f"[ERROR] : '{cmd}' is does not exist.")
+
