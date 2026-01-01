@@ -3,7 +3,7 @@ import ctypes
 import subprocess
 from nbt import nbt
 
-ctypes.windll.kernel32.SetConsoleTitleW("J Tool Launcher v2.4")
+ctypes.windll.kernel32.SetConsoleTitleW("J Tool Launcher v2.7")
 
 # --- [1] 경로 설정 ---
 BASE_DIR = os.path.dirname(os.path.abspath(__file__)).strip()
@@ -149,4 +149,5 @@ if __name__ == "__main__":
 
         elif cmd in ["exit", "quit"]: break
         else: print(f"[ERROR] : '{cmd}' is does not exist.")
+
 
